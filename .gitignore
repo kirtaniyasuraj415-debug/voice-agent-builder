@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+**/node_modules/
+**/node_modules
+
+# Build artifacts / generated
+**/.next/
+**/.turbo/
+**/.cache/
+**/*.tsbuildinfo
+**/*.egg-info/
+**/.pytest_cache/
+
+# Environment secrets (never commit real env)
+.env
+.env.local
+.env.production
+.env.development
+/app/apps/web/.env*
+/app/apps/voice-worker/.env*
+/app/apps/voice-worker/.venv
+
+# Caches and logs
+*.log
+.opencode/
+/tmp/
+
+# External tooling / unrelated checkouts (not part of this project)
+/Speech/
+/.agents/
+/share/
+/state/
+/skills-lock.json
