@@ -1,4 +1,12 @@
-.env*
+# env secrets never committed
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+!.env.example
+
+# python
 .venv
 __pycache__/
 *.pyc

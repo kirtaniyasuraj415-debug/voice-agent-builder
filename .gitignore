@@ -16,7 +16,10 @@ node_modules/
 .env.local
 .env.production
 .env.development
+.env.test
+!.env.example
 /app/apps/web/.env*
+!/app/apps/web/.env.example
 /app/apps/voice-worker/.env*
 /app/apps/voice-worker/.venv
 
